@@ -1,0 +1,70 @@
+JSON Schema Validator
+
+Programming Language: Python 3.10+
+Frontend: Tkinter Desktop GUI
+Validation Engine: jsonschema
+Supported Schema: JSON Schema Draft 7, 2019-09, and 2020-12
+
+Software features
+- JSON validation: Detect malformed JSON and syntax errors.
+- Schema validation: Check JSON documents against custom schemas.
+- Multiple schema drafts: Support Draft 7, 2019-09, and 2020-12.
+- Detailed errors: Identify invalid fields, missing required properties, and incorrect data types.
+- Error navigation: Display the JSON path associated with each validation error.
+- JSON formatting: Pretty-print JSON documents.
+- Sample templates: Load example JSON data and matching schemas.
+- File import: Open existing .json files.
+- Validation reports: Export results as JSON, CSV, or TXT.
+- Batch validation: Validate multiple JSON files against one schema.
+- CLI support: Run validations from a terminal or automation script.
+- Offline processing: Validate local files without uploading data to a server.
+
+
+How to install and run
+Step 1: Download and extract the ZIP file.
+Step 2: Open the extracted project folder in VS Code or a terminal.
+Step 3: Install the required package:
+Bash
+python -m pip install -r requirements.txt
+
+Step 4: Launch the desktop application:
+Bash
+python json_schema_validator.py
+
+Step 5: Click Load Sample or open your own JSON data and schema files.
+Step 6: Select the schema draft and click Validate JSON.
+Step 7: Review validation errors and export the results.
+
+
+Example JSON validation
+Example JSON data
+JSON
+{
+  "name": "Radian Watch",
+  "price": 299.99,
+  "in_stock": true
+}
+
+Example JSON Schema
+JSON
+{
+  "type": "object",
+  "required": ["name", "price"],
+  "properties": {
+    "name": {"type": "string"},
+    "price": {"type": "number", "minimum": 0},
+    "in_stock": {"type": "boolean"}
+  }
+}
+
+
+
+Command-line automation
+You can also validate files without opening the GUI:
+Bash
+python json_schema_validator.py --data sample_data.json --schema sample_schema.json --report result.json
+
+For batch validation:
+Bash
+python json_schema_validator.py --batch ./examples --schema sample_schema.json --report batch.json
+

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "price"
+  ],
+  "properties": {
+    "id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2
+    },
+    "price": {
+      "type": "number",
+      "minimum": 0
+    },
+    "in_stock": {
+      "type": "boolean"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "specs": {
+      "type": "object",
+      "properties": {
+        "material": {
+          "type": "string"
+        },
+        "warranty_years": {
+          "type": "integer"
+        }
+      }
+    }
+  }
+}

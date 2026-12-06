@@ -1,0 +1,14 @@
+{
+  "id": 1001,
+  "name": "Radian Watch",
+  "price": 299.99,
+  "in_stock": true,
+  "tags": [
+    "watch",
+    "men"
+  ],
+  "specs": {
+    "material": "stainless steel",
+    "warranty_years": 2
+  }
+}
